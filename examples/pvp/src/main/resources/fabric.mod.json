@@ -1,0 +1,19 @@
+{
+    "schemaVersion": 1,
+    "id": "bigchicken-pvp-example",
+    "version": "${version}",
+    "name": "BigChicken PvP Example",
+    "description": "Example mod demonstrating the BigChicken Library PvP Framework",
+    "authors": ["BigChicken"],
+    "license": "MIT",
+    "environment": "*",
+    "entrypoints": {
+        "main": ["net.bigchickenlibrary.examples.pvp.PvPExampleMod"]
+    },
+    "depends": {
+        "fabricloader": ">=0.16.9",
+        "fabric-api": "*",
+        "bigchickenlibrary": "*",
+        "minecraft": ">=1.21.1"
+    }
+}

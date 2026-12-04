@@ -1,0 +1,17 @@
+{
+    "schemaVersion": 1,
+    "id": "bigchicken-bedwars-example",
+    "version": "${version}",
+    "name": "BigChicken Bedwars Example",
+    "description": "Example mod demonstrating the BigChicken Library Bedwars Framework",
+    "authors": ["BigChicken"],
+    "license": "MIT",
+    "environment": "*",
+    "entrypoints": { "main": ["net.bigchickenlibrary.examples.bedwars.BedwarsExampleMod"] },
+    "depends": {
+        "fabricloader": ">=0.16.9",
+        "fabric-api": "*",
+        "bigchickenlibrary": "*",
+        "minecraft": ">=1.21.1"
+    }
+}

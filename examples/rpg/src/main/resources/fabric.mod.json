@@ -1,0 +1,17 @@
+{
+    "schemaVersion": 1,
+    "id": "bigchicken-rpg-example",
+    "version": "${version}",
+    "name": "BigChicken RPG Example",
+    "description": "Example mod demonstrating the BigChicken Library RPG Framework",
+    "authors": ["BigChicken"],
+    "license": "MIT",
+    "environment": "*",
+    "entrypoints": { "main": ["net.bigchickenlibrary.examples.rpg.RpgExampleMod"] },
+    "depends": {
+        "fabricloader": ">=0.16.9",
+        "fabric-api": "*",
+        "bigchickenlibrary": "*",
+        "minecraft": ">=1.21.1"
+    }
+}

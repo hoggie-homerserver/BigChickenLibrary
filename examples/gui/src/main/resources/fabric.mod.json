@@ -1,0 +1,17 @@
+{
+    "schemaVersion": 1,
+    "id": "bigchicken-gui-example",
+    "version": "${version}",
+    "name": "BigChicken GUI Example",
+    "description": "Example mod demonstrating the BigChicken Library GUI/HUD/Theme/Animation Framework",
+    "authors": ["BigChicken"],
+    "license": "MIT",
+    "environment": "*",
+    "entrypoints": { "main": ["net.bigchickenlibrary.examples.gui.GuiExampleMod"] },
+    "depends": {
+        "fabricloader": ">=0.16.9",
+        "fabric-api": "*",
+        "bigchickenlibrary": "*",
+        "minecraft": ">=1.21.1"
+    }
+}
