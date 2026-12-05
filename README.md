@@ -1,3 +1,5 @@
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/G2Z820M9XT)
+
 # BigChicken Library
 
 A comprehensive Minecraft modding framework for **Fabric 1.21.1** (Java 21).
